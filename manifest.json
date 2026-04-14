@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Organizer Pro",
+  "version": "1.0.0",
+  "description": "Automatically group tabs by domain and clean up duplicates across all open windows.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Organize Tabs",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "permissions": [
+    "tabs",
+    "tabGroups"
+  ]
+}
